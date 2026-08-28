@@ -1,0 +1,6 @@
+{
+  "name": "Multimedia Authenticity Verification System",
+  "description": "A comprehensive, 100% free and open-source client-side digital media forensics and authenticity verification system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
